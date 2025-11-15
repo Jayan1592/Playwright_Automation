@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-23T15:19:29 IST" name="Suite" finished-at="2025-06-23T15:20:21 IST" duration-ms="51530">
+    <groups>
+    </groups>
+    <test started-at="2025-06-23T15:19:29 IST" name="Test" finished-at="2025-06-23T15:20:21 IST" duration-ms="51530">
+      <class name="org.testFunctions.PAB">
+        <test-method signature="tc_001(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.testFunctions.PAB@3e08ff24]" started-at="2025-06-23T15:19:40 IST" name="tc_001" data-provider="PAB" finished-at="2025-06-23T15:20:21 IST" duration-ms="40531" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[PAB]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Individual]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SELECT CUST_INS_CODE FROM (SELECT cust_CODE AS cust_INS_CODE FROM m_customer WHERE cust_first_name IS NOT NULL AND cust_last_name IS NOT NULL AND cust_mobile_no IS NOT NULL AND cust_nationality IS NOT NULL AND length(cust_nationality) = '11' AND length(cust_mobile_no) = '8' UNION SELECT INS_CODE AS cust_INS_CODE FROM m_insured WHERE ins_mobile_no IS NOT NULL AND ins_first_name IS NOT NULL AND ins_last_name IS NOT NULL AND ins_email1 IS NOT NULL AND ins_civil_id IS NOT NULL AND length(ins_civil_id) = '11' AND length(ins_mobile_no) = '8') ORDER BY dbms_random.random FETCH FIRST 1 ROWS ONLY]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[CUST_INS_CODE]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[34555666]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Family]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Travel Cash / Credit]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[AL Khattiya]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[234]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Cash]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[CASH]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[346744]]>
+              </value>
+            </param>
+            <param index="14">
+              <value>
+                <![CDATA[Doha Bank]]>
+              </value>
+            </param>
+            <param index="15">
+              <value>
+                <![CDATA[4.24E+12]]>
+              </value>
+            </param>
+            <param index="16">
+              <value>
+                <![CDATA[Y]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_001 -->
+      </class> <!-- org.testFunctions.PAB -->
+      <class name="org.testFunctions.Motor_Login">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:org.testFunctions.Motor_Login@7c137fd5]" started-at="2025-06-23T15:19:05 IST" name="setUp" finished-at="2025-06-23T15:19:29 IST" duration-ms="24427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc_001(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.testFunctions.Motor_Login@7c137fd5]" started-at="2025-06-23T15:19:29 IST" name="tc_001" data-provider="Login" finished-at="2025-06-23T15:19:40 IST" duration-ms="10786" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[uwjr]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SELECT PKG_USER_PASSWORD.FN_DECRYPT_PASSWORD('uwjr') USER_PASSWORD FROM DUAL]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Junior Underwriter]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[USER_PASSWORD]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Y]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_001 -->
+      </class> <!-- org.testFunctions.Motor_Login -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
